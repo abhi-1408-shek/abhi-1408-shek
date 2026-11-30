@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Tokenisation is not in APX**
+**📄 Local Matters: Calibration Requirements in Online Conformal Forecasting**
 
-👥 *Authors*: Violeta Kastreva, Philip Whittington, Dennis Komm et al.
+👥 *Authors*: Manush Sanchela, Pritam Anand
 
-📝 *Abstract*: In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under both a compression or...
+📝 *Abstract*: This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing m...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2611.34938v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2611.37953v1)
 
-*Last updated: 2026-11-29 06:56 UTC*
+*Last updated: 2026-11-30 07:43 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
