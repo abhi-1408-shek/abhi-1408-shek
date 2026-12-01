@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Local Matters: Calibration Requirements in Online Conformal Forecasting**
+**📄 When and Why Muon Wins: A Complexity-Theoretic Separation from SGD**
 
-👥 *Authors*: Manush Sanchela, Pritam Anand
+👥 *Authors*: Hongyi Tao, Dingzhi Yu, Difan Zou et al.
 
-📝 *Abstract*: This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing m...
+📝 *Abstract*: Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptio...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2611.37953v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2611.41906v1)
 
-*Last updated: 2026-11-30 07:43 UTC*
+*Last updated: 2026-12-01 15:36 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
