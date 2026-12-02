@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 When and Why Muon Wins: A Complexity-Theoretic Separation from SGD**
+**📄 Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning**
 
-👥 *Authors*: Hongyi Tao, Dingzhi Yu, Difan Zou et al.
+👥 *Authors*: Ruixiang Zhang
 
-📝 *Abstract*: Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptio...
+📝 *Abstract*: Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL ...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2611.41906v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.02448v1)
 
-*Last updated: 2026-12-01 15:36 UTC*
+*Last updated: 2026-12-02 21:11 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
