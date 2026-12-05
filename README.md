@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning**
+**📄 Learning to Learn Experiential Knowledge**
 
-👥 *Authors*: Ruixiang Zhang
+👥 *Authors*: Tong Chen, Teng Xiao, Mohan Cao et al.
 
-📝 *Abstract*: Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL ...
+📝 *Abstract*: Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and wo...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.02448v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.06319v1)
 
-*Last updated: 2026-12-02 21:11 UTC*
+*Last updated: 2026-12-05 07:14 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
