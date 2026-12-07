@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Learning to Learn Experiential Knowledge**
+**📄 Predicting Final Model Behavior with Function Coordinates is Feasible**
 
-👥 *Authors*: Tong Chen, Teng Xiao, Mohan Cao et al.
+👥 *Authors*: George Stoica, Yashas Samaga, Ali Farhadi et al.
 
-📝 *Abstract*: Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and wo...
+📝 *Abstract*: Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual exa...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.06319v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.07984v1)
 
-*Last updated: 2026-12-06 07:00 UTC*
+*Last updated: 2026-12-07 07:38 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
