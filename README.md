@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Predicting Final Model Behavior with Function Coordinates is Feasible**
+**📄 Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue**
 
-👥 *Authors*: George Stoica, Yashas Samaga, Ali Farhadi et al.
+👥 *Authors*: Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
 
-📝 *Abstract*: Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual exa...
+📝 *Abstract*: AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) ju...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.07984v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.13673v1)
 
-*Last updated: 2026-12-07 07:38 UTC*
+*Last updated: 2026-12-09 10:53 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
