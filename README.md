@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue**
+**📄 Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers**
 
-👥 *Authors*: Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
+👥 *Authors*: Yunjae Won, Hyeonbin Hwang, Minjoon Seo et al.
 
-📝 *Abstract*: AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) ju...
+📝 *Abstract*: Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with ...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.13673v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.15491v1)
 
-*Last updated: 2026-12-09 10:53 UTC*
+*Last updated: 2026-12-10 14:05 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
