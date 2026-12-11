@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers**
+**📄 SoPhy: Physically Plausible Video Generation via Self-Distillation**
 
-👥 *Authors*: Yunjae Won, Hyeonbin Hwang, Minjoon Seo et al.
+👥 *Authors*: Md Haider Zama, David Romero, Salman Khan et al.
 
-📝 *Abstract*: Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with ...
+📝 *Abstract*: Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful phy...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.15491v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.17344v1)
 
-*Last updated: 2026-12-10 14:05 UTC*
+*Last updated: 2026-12-11 14:41 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
