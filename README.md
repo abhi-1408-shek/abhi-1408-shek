@@ -80,7 +80,7 @@ timeline
 
 🔗 [Read on ArXiv](https://arxiv.org/abs/2612.17344v1)
 
-*Last updated: 2026-12-11 14:41 UTC*
+*Last updated: 2026-12-12 14:30 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
