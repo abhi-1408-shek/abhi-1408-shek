@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 SoPhy: Physically Plausible Video Generation via Self-Distillation**
+**📄 EigenMark : Robust and Undetectable Image Watermarking**
 
-👥 *Authors*: Md Haider Zama, David Romero, Salman Khan et al.
+👥 *Authors*: Syamantak Kumar, Brian Jiang, Noah Golowich et al.
 
-📝 *Abstract*: Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful phy...
+📝 *Abstract*: We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draw...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.17344v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.19030v1)
 
-*Last updated: 2026-12-13 12:58 UTC*
+*Last updated: 2026-12-14 13:37 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
