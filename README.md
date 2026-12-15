@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 EigenMark : Robust and Undetectable Image Watermarking**
+**📄 SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**
 
-👥 *Authors*: Syamantak Kumar, Brian Jiang, Noah Golowich et al.
+👥 *Authors*: Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu et al.
 
-📝 *Abstract*: We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draw...
+📝 *Abstract*: General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invarian...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.19030v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.22962v1)
 
-*Last updated: 2026-12-14 13:37 UTC*
+*Last updated: 2026-12-15 19:16 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
