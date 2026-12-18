@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**
+**📄 DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)**
 
-👥 *Authors*: Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu et al.
+👥 *Authors*: Jiayi Qu, Longlong Lin
 
-📝 *Abstract*: General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invarian...
+📝 *Abstract*: Contrastive learning has become a prominent deep graph clustering paradigm by aligning augmented views to learn cluster-friendly representations. Despite their success, existing methods still suffer from two limitations. First, their views are usually differentiated along a single axis, either at...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.22962v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.28483v1)
 
-*Last updated: 2026-12-15 19:16 UTC*
+*Last updated: 2026-12-18 04:56 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
