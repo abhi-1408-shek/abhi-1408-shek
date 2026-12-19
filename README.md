@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)**
+**📄 Self-Sparsifying Representations in Joint-Embedding Predictive Architectures**
 
-👥 *Authors*: Jiayi Qu, Longlong Lin
+👥 *Authors*: Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al.
 
-📝 *Abstract*: Contrastive learning has become a prominent deep graph clustering paradigm by aligning augmented views to learn cluster-friendly representations. Despite their success, existing methods still suffer from two limitations. First, their views are usually differentiated along a single axis, either at...
+📝 *Abstract*: Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code,...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.28483v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.29447v1)
 
-*Last updated: 2026-12-18 04:56 UTC*
+*Last updated: 2026-12-19 04:47 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
