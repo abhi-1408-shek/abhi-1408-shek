@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Self-Sparsifying Representations in Joint-Embedding Predictive Architectures**
+**📄 CaRP: Confidence and Reliability in Parsing**
 
-👥 *Authors*: Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al.
+👥 *Authors*: Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey
 
-📝 *Abstract*: Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code,...
+📝 *Abstract*: Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.29447v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.31361v1)
 
-*Last updated: 2026-12-19 04:47 UTC*
+*Last updated: 2026-12-21 05:02 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
