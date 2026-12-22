@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 CaRP: Confidence and Reliability in Parsing**
+**📄 Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence**
 
-👥 *Authors*: Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey
+👥 *Authors*: Haoxiang Ren, Yifei Sheng, Haonan Wang et al.
 
-📝 *Abstract*: Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong...
+📝 *Abstract*: Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual improvements in capability. Offline world model-based reinforcement learning (MBRL) offers a promising path toward this goal by allowing vision-lan...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.31361v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.34257v1)
 
-*Last updated: 2026-12-21 05:02 UTC*
+*Last updated: 2026-12-22 06:21 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
