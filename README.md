@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence**
+**📄 Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE**
 
-👥 *Authors*: Haoxiang Ren, Yifei Sheng, Haonan Wang et al.
+👥 *Authors*: Chongjun Tu, Wei Cheng, Peng Ye et al.
 
-📝 *Abstract*: Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual improvements in capability. Offline world model-based reinforcement learning (MBRL) offers a promising path toward this goal by allowing vision-lan...
+📝 *Abstract*: Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pru...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.34257v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.37744v1)
 
-*Last updated: 2026-12-22 06:21 UTC*
+*Last updated: 2026-12-23 05:41 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
