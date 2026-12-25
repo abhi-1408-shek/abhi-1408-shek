@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE**
+**📄 Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning**
 
-👥 *Authors*: Chongjun Tu, Wei Cheng, Peng Ye et al.
+👥 *Authors*: Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al.
 
-📝 *Abstract*: Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pru...
+📝 *Abstract*: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this loop...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.37744v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.41432v1)
 
-*Last updated: 2026-12-23 05:41 UTC*
+*Last updated: 2026-12-25 05:34 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
