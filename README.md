@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning**
+**📄 In-context calibration enables universal motor decoding across individuals, tasks and species**
 
-👥 *Authors*: Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al.
+👥 *Authors*: Mu Nan, Changmin Chen, Chenghan Xie et al.
 
-📝 *Abstract*: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this loop...
+📝 *Abstract*: Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or sessio...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.41432v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.49156v1)
 
-*Last updated: 2026-12-28 05:49 UTC*
+*Last updated: 2026-12-31 05:54 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
