@@ -72,15 +72,15 @@ timeline
 <div align="center">
 
 <!--START_SECTION:arxiv-->
-**📄 In-context calibration enables universal motor decoding across individuals, tasks and species**
+**📄 High-dimensional Bayesian Inversion with Black-box Simulators**
 
-👥 *Authors*: Mu Nan, Changmin Chen, Chenghan Xie et al.
+👥 *Authors*: Dhruv V. Patel, Jonghyun Lee, Matthew W. Farthing et al.
 
-📝 *Abstract*: Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or sessio...
+📝 *Abstract*: Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative...
 
-🔗 [Read on ArXiv](https://arxiv.org/abs/2612.49156v1)
+🔗 [Read on ArXiv](https://arxiv.org/abs/2612.51164v1)
 
-*Last updated: 2026-12-31 05:54 UTC*
+*Last updated: 2027-01-01 06:19 UTC*
 <!--END_SECTION:arxiv-->
 
 </div>
